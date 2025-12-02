@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>TechStore Hardware</title>
+
+  <meta name="description" content="Montagem de PCs Gamer e profissionais com qualidade e desempenho.">
+  <meta name="author" content="Gabriel Hadad">
+
+  <link rel="icon" href="resources/img/favicon.png" type="image/png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="resources/css/style.css">
+</head>
+<body>
+
+
+<header>
+  <!-- BARRA DE NAVEGAÇÃO NO TOPO DO HERO -->
+  <nav class="barra-navegacao" aria-label="Navegação principal">
+    <ul>
+      <li><a href="#secao-produtos">Produtos</a></li>
+      <li><a href="#galeria-tech">Galeria</a></li>
+      <li><a href="#sobre-techstore">Sobre</a></li>
+      <li><a href="#servicos-techstore">Serviços</a></li>
+      <li><a href="#onde-estamos">Localização</a></li>
+      <li><a href="#onde-estamos">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div id="carrossel-principal" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carrossel-principal" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carrossel-principal" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#carrossel-principal" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active slide-principal" style="background-image: url('resources/img/hero/hero1.jpg');">
+        <div class="overlay conteudo-hero">
+          <p class="texto-destaque">Hardware de Alta Performance</p>
+          <h1 class="titulo-hero">TechStore Hardware</h1>
+          <p class="subtitulo-hero">Montamos, otimizamos e entregamos PCs prontos para jogar e trabalhar no limite.</p>
+          <div class="acoes-hero">
+            <a href="#secao-produtos" class="botao-neon">
+              <ion-icon name="desktop-outline"></ion-icon>
+              Produtos em destaque
+            </a>
+            <a
+              href="https://wa.me/5551996704404?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20TechStore%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%21" target="_blank"class="botao-transparente">
+              <ion-icon name="chatbubbles-outline"></ion-icon>
+              Falar com especialista
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="carousel-item slide-principal" style="background-image: url('resources/img/hero/hero2.jpg');">
+        <div class="overlay conteudo-hero">
+          <p class="texto-destaque">Linha Gamer Premium</p>
+          <h1 class="titulo-hero">Monte seu PC Gamer</h1>
+          <p class="subtitulo-hero">Configurações sob medida para o seu orçamento e para os jogos que você realmente joga.</p>
+          <div class="acoes-hero">
+            <a href="#servicos-techstore" class="botao-neon">
+              <ion-icon name="construct-outline"></ion-icon>
+              Ver serviços
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="carousel-item slide-principal" style="background-image: url('resources/img/hero/hero3.jpg');">
+        <div class="overlay conteudo-hero">
+          <p class="texto-destaque">Estabilidade e Garantia</p>
+          <h1 class="titulo-hero">Qualidade e Desempenho</h1>
+          <p class="subtitulo-hero">Testes de stress, garantia estendida e suporte próximo para o seu setup.</p>
+          <div class="acoes-hero">
+            <a href="#onde-estamos" class="botao-neon">
+              <ion-icon name="location-outline"></ion-icon>
+              Onde estamos
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CONTROLES -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carrossel-principal" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carrossel-principal" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- PRODUTOS -->
+<main id="secao-produtos" class="grade-produtos">
+
+  <!-- Produto 1 -->
+  <article class="cartao-produto">
+    <div class="etiqueta-produto">Mais vendido</div>
+
+    <figure class="imagem-produto">
+      <img src="resources/img/produtos/pc1.jpg" alt="PC Gamer TechStore — Starter">
+      <figcaption class="sr-only">Imagem ilustrativa do PC Gamer TechStore — Starter</figcaption>
+    </figure>
+
+    <h3 class="nome-produto">PC Gamer TechStore — Starter</h3>
+
+    <p class="preco-produto">R$ 4.999,00</p>
+
+    <p class="especificacao-produto">
+      Ryzen 5 · 16GB RAM · GTX 1660 Super · SSD 480GB
+    </p>
+
+    <p class="avaliacao-produto">
+      <span class="avaliacao-estrelas" aria-hidden="true">
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star-outline"></ion-icon>
+      </span>
+      <span class="avaliacao-detalhe">4,7 • 128 avaliações</span>
+    </p>
+
+    <div class="acoes-produto">
+      <button class="botao-neon" data-bs-toggle="modal" data-bs-target="#modal-pc">
+        <ion-icon name="information-circle-outline"></ion-icon>
+        Ver detalhes
+      </button>
+      <button class="botao-transparente" data-bs-toggle="modal" data-bs-target="#modal-upgrade">
+        <ion-icon name="rocket-outline"></ion-icon>
+        Potencialize seu PC
+      </button>
+    </div>
+  </article>
+
+  <!-- Produto 2 -->
+  <article class="cartao-produto">
+    <div class="etiqueta-produto alternativa">Oferta</div>
+
+    <figure class="imagem-produto">
+      <img src="resources/img/produtos/gpu1.jpg" alt="Placa de vídeo RTX 3060 12GB">
+      <figcaption class="sr-only">Imagem ilustrativa da placa de vídeo RTX 3060 de 12GB de VRAM</figcaption>
+    </figure>
+
+    <h3 class="nome-produto">RTX 3060 12GB</h3>
+
+    <p class="preco-produto">R$ 1.999,00</p>
+
+    <p class="especificacao-produto">
+      Ideal para Full HD e 1440p em alto desempenho.
+    </p>
+
+    <p class="avaliacao-produto">
+      <span class="avaliacao-estrelas" aria-hidden="true">
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star-outline"></ion-icon>
+      </span>
+      <span class="avaliacao-detalhe">4,6 • 93 avaliações</span>
+    </p>
+
+    <div class="acoes-produto">
+      <button class="botao-transparente" data-bs-toggle="modal" data-bs-target="#modal-compatibilidade">
+        <ion-icon name="git-compare-outline"></ion-icon>
+        Ver compatibilidade
+      </button>
+    </div>
+  </article>
+
+  <!-- Produto 3 -->
+  <article class="cartao-produto">
+    <div class="etiqueta-produto alternativa">Oferta</div>
+
+    <figure class="imagem-produto">
+      <img src="resources/img/produtos/cpu1.jpg" alt="Processador Ryzen 5 5600X">
+      <figcaption class="sr-only">Imagem ilustrativa do processador Ryzen 5 5600X</figcaption>
+    </figure>
+
+    <h3 class="nome-produto">Ryzen 5 5600X</h3>
+
+    <p class="preco-produto">R$ 899,00</p>
+
+    <p class="especificacao-produto">
+      Excelente custo-benefício para jogos e multitarefa.
+    </p>
+
+    <p class="avaliacao-produto">
+      <span class="avaliacao-estrelas" aria-hidden="true">
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+      </span>
+      <span class="avaliacao-detalhe">4,9 • 210 avaliações</span>
+    </p>
+
+    <div class="acoes-produto">
+      <button class="botao-transparente" data-bs-toggle="modal" data-bs-target="#modal-processador">
+        <ion-icon name="document-text-outline"></ion-icon>
+        Ver detalhes técnicos
+      </button>
+    </div>
+  </article>
+
+  <!-- Produto 4 -->
+  <article class="cartao-produto">
+    <div class="etiqueta-produto alternativa">Oferta</div>
+
+    <figure class="imagem-produto">
+      <img src="resources/img/produtos/cpu1.jpg" alt="Processador Ryzen 5 5500">
+      <figcaption class="sr-only">Imagem ilustrativa do processador Ryzen 5 5500</figcaption>
+    </figure>
+
+    <h3 class="nome-produto">Ryzen 5 5500</h3>
+
+    <p class="preco-produto">R$ 749,00</p>
+
+    <p class="especificacao-produto">
+      Ótimo desempenho em jogos competitivos.
+    </p>
+
+    <p class="avaliacao-produto">
+      <span class="avaliacao-estrelas" aria-hidden="true">
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star"></ion-icon>
+        <ion-icon name="star-outline"></ion-icon>
+      </span>
+      <span class="avaliacao-detalhe">4,8 • 180 avaliações</span>
+    </p>
+
+    <div class="acoes-produto">
+      <button class="botao-transparente" data-bs-toggle="modal" data-bs-target="#modal-processador5500">
+        <ion-icon name="document-text-outline"></ion-icon>
+        Ver detalhes técnicos
+      </button>
+    </div>
+  </article>
+
+</main>
+
+<!-- MODAL ESPECIFICAÇÕES PC -->
+<div class="modal fade" id="modal-pc" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-grande">
+    <div class="modal-content modal-tecnologia">
+
+      <div class="modal-header">
+        <h5 class="titulo-modal" id="titulo-modal-pc">
+          <ion-icon name="information-circle-outline" aria-hidden="true"></ion-icon>
+          PC Gamer TechStore — Starter
+        </h5>
+
+        <button type="button" class="btn-fechar" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <ul class="nav nav-pills abas-modal" id="abas-pc" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active"
+              id="aba-especificacoes"
+              data-bs-toggle="pill"
+              data-bs-target="#conteudo-especificacoes"
+              type="button"
+              role="tab"
+              aria-selected="true">
+              Especificações
+            </button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button class="nav-link"
+              id="aba-desempenho"
+              data-bs-toggle="pill"
+              data-bs-target="#conteudo-desempenho"
+              type="button"
+              role="tab"
+              aria-selected="false">
+              Desempenho
+            </button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button class="nav-link"
+              id="aba-garantia"
+              data-bs-toggle="pill"
+              data-bs-target="#conteudo-garantia"
+              type="button"
+              role="tab"
+              aria-selected="false">
+              Garantia
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content conteudo-abas-modal">
+
+          <div class="tab-pane fade show active"
+            id="conteudo-especificacoes"
+            role="tabpanel"
+            aria-labelledby="aba-especificacoes">
+            <ul class="lista-especificacoes">
+              <li>Processador: AMD Ryzen 5 5600G</li>
+              <li>Placa de vídeo: GTX 1660 Super 6GB</li>
+              <li>Memória RAM: 16GB DDR4 3200MHz</li>
+              <li>Armazenamento: SSD 480GB</li>
+              <li>Fonte: 500W 80 Plus Bronze</li>
+              <li>Gabinete com airflow otimizado e fans RGB frontais</li>
+            </ul>
+          </div>
+
+          <div class="tab-pane fade"
+            id="conteudo-desempenho"
+            role="tabpanel"
+            aria-labelledby="aba-desempenho">
+            <p class="texto-modal">
+              Em testes internos, este PC entrega desempenho médio de:
+            </p>
+            <ul class="lista-especificacoes">
+              <li>CS:GO (Full HD • Médio/Alto): 280+ FPS</li>
+              <li>Fortnite (Full HD • Médio): 160+ FPS</li>
+              <li>Valorant (Full HD • Alto): 240+ FPS</li>
+              <li>GTA V (Full HD • Alto): 90+ FPS</li>
+            </ul>
+            <p class="texto-modal">
+              Os valores podem variar de acordo com o jogo e atualizações.
+            </p>
+          </div>
+
+          <div class="tab-pane fade"
+            id="conteudo-garantia"
+            role="tabpanel"
+            aria-labelledby="aba-garantia">
+            <p class="texto-modal">
+              Todos os PCs TechStore passam por testes de <b>estresse</b> antes do envio.
+            </p>
+            <ul class="lista-especificacoes">
+              <li>Garantia de 12 meses com suporte dedicado.</li>
+              <li>Opção de garantia estendida para 24 meses.</li>
+              <li>Suporte remoto para dúvidas de configuração.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-footer rodape-modal">
+        <button class="botao-transparente" data-bs-dismiss="modal">
+          <ion-icon name="close-circle-outline" aria-hidden="true"></ion-icon>
+          Fechar
+        </button>
+
+        <button
+          class="botao-neon"
+          type="button"
+          data-bs-dismiss="modal"
+          onclick="window.open('https://wa.me/5551996704404?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TechStore%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!','_blank');"
+        >
+          <ion-icon name="logo-whatsapp" aria-hidden="true"></ion-icon>
+          Falar com especialista
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MODAL UPGRADE -->
+<div class="modal fade" id="modal-upgrade" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content modal-tecnologia">
+
+      <div class="modal-header">
+        <h5 class="titulo-modal" id="titulo-modal-upgrade">
+          <ion-icon name="rocket-outline" aria-hidden="true"></ion-icon>
+          Melhore o Desempenho do PC
+        </h5>
+        <button type="button" class="btn-fechar" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <p class="texto-modal">
+          Veja algumas opções para elevar ainda mais o desempenho desta configuração.
+        </p>
+
+        <ul class="lista-especificacoes">
+          <li>
+            <strong>Fonte 650W 80 Plus Bronze</strong> — mais folga para futuros upgrades 
+            <span class="valor-extra">+ R$ 250,00</span>
+          </li>
+          <li>
+            <strong>RTX 2060 6GB</strong> — mais FPS em jogos competitivos e AAA 
+            <span class="valor-extra">+ R$ 1.200,00</span>
+          </li>
+          <li>
+            <strong>+16GB RAM DDR4</strong> — melhor multitarefa e edição leve 
+            <span class="valor-extra">+ R$ 290,00</span>
+          </li>
+        </ul>
+
+        <p class="texto-aviso">
+          * Opções sujeitas à análise técnica. Consulte compatibilidade antes da compra.
+        </p>
+      </div>
+
+      <div class="rodape-modal">
+        <button class="botao-transparente" data-bs-dismiss="modal">
+          <ion-icon name="close-circle-outline" aria-hidden="true"></ion-icon>
+          Fechar
+        </button>
+
+        <button
+          class="botao-neon"
+          type="button"
+          data-bs-dismiss="modal"
+          onclick="window.open('https://wa.me/5551996704404?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TechStore%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!','_blank');"
+        >
+          <ion-icon name="logo-whatsapp" aria-hidden="true"></ion-icon>
+          Falar com especialista
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MODAL COMPATIBILIDADE GPU -->
+<div class="modal fade" id="modal-compatibilidade" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content modal-tecnologia">
+
+      <div class="modal-header">
+        <h5 class="titulo-modal" id="titulo-modal-compatibilidade">
+          <ion-icon name="git-compare-outline" aria-hidden="true"></ion-icon>
+          Compatibilidade — RTX 3060 12GB
+        </h5>
+        <button type="button" class="btn-fechar" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <p class="texto-modal">
+          A RTX 3060 12GB é indicada para:
+        </p>
+        <ul class="lista-especificacoes">
+          <li>Placas-mãe com slot PCI-Express x16 (geração 3.0 ou superior)</li>
+          <li>Fonte de no mínimo 550W com boa certificação</li>
+          <li>Gabinetes com suporte para placas de até 30cm</li>
+        </ul>
+        <p class="texto-aviso">
+          * Em caso de dúvida sobre compatibilidade, nos envie as especificações do seu PC.
+        </p>
+      </div>
+
+      <div class="rodape-modal">
+        <button class="botao-transparente" data-bs-dismiss="modal">
+          <ion-icon name="close-circle-outline" aria-hidden="true"></ion-icon>
+          Fechar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- MODAL DETALHES CPU -->
+<div class="modal fade" id="modal-processador" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content modal-tecnologia">
+
+      <div class="modal-header">
+        <h5 class="titulo-modal" id="titulo-modal-processador">
+          <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+          Detalhes Técnicos — Ryzen 5 5600X
+        </h5>
+        <button type="button" class="btn-fechar" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <ul class="lista-especificacoes">
+          <li>6 núcleos e 12 threads</li>
+          <li>Clock base: 3.7GHz • Boost: até 4.6GHz</li>
+          <li>Socket AM4</li>
+          <li>Compatível com memórias DDR4</li>
+          <li>Excelente custo-benefício para jogos e multitarefa</li>
+        </ul>
+        <p class="texto-aviso">
+          * Recomendado utilizar com placa-mãe compatível e BIOS atualizada.
+        </p>
+      </div>
+
+      <div class="rodape-modal">
+        <button class="botao-transparente" data-bs-dismiss="modal">
+          <ion-icon name="close-circle-outline" aria-hidden="true"></ion-icon>
+          Fechar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MODAL DETALHES CPU — RYZEN 5 5500 -->
+<div class="modal fade" id="modal-processador5500" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content modal-tecnologia">
+
+      <div class="modal-header">
+        <h5 class="titulo-modal" id="titulo-modal-processador5500">
+          <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+          Detalhes Técnicos — Ryzen 5 5500
+        </h5>
+        <button type="button" class="btn-fechar" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body">
+        <ul class="lista-especificacoes">
+          <li>6 núcleos e 12 threads</li>
+          <li>Clock base: 3.6GHz • Boost: até 4.2GHz</li>
+          <li>Socket AM4</li>
+          <li>Compatível com memórias DDR4</li>
+          <li>Excelente opção para jogos competitivos</li>
+          <li>Ótimo custo-benefício para montar um PC gamer</li>
+        </ul>
+        <p class="texto-aviso">
+          * Recomendado utilizar com placa-mãe compatível e BIOS atualizada.
+        </p>
+      </div>
+
+      <div class="rodape-modal">
+        <button class="botao-transparente" data-bs-dismiss="modal">
+          <ion-icon name="close-circle-outline" aria-hidden="true"></ion-icon>
+          Fechar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<!-- GALERIA -->
+<section id="galeria-tech" aria-labelledby="titulo-galeria-tech">
+  <div class="cabecalho-secao">
+    <h2 id="titulo-galeria-tech">Galeria Tech</h2>
+    <p class="subtitulo-secao">
+      Momentos do nosso processo de montagem, organização e testes de desempenho antes da entrega ao cliente.
+    </p>
+  </div>
+
+  <div class="filtros-galeria" role="group" aria-label="Filtro da Galeria">
+    <button type="button" class="botao-transparente ativo" data-filtro-galeria="todos" aria-pressed="true">
+      Todos
+    </button>
+    <button type="button" class="botao-transparente" data-filtro-galeria="montagem" aria-pressed="false">
+      Montagem
+    </button>
+    <button type="button" class="botao-transparente" data-filtro-galeria="testes" aria-pressed="false">
+      Testes
+    </button>
+    <button type="button" class="botao-transparente" data-filtro-galeria="setup" aria-pressed="false">
+      Setups
+    </button>
+    <button type="button" class="botao-transparente" data-filtro-galeria="organizacao" aria-pressed="false">
+      Organização
+    </button>
+  </div>
+
+  <div class="grade-galeria">
+    <figure class="item-galeria"
+            data-categoria="montagem"
+            data-titulo="Montagem profissional"
+            data-descricao="Montagem com foco em airflow, organização interna e estabilidade térmica.">
+      <img src="resources/img/galeria/g1.jpg" alt="Montagem profissional de PC Gamer com excelente organização de cabos.">
+      <figcaption>Airflow otimizado e montagem interna bem organizada.</figcaption>
+    </figure>
+
+    <figure class="item-galeria"
+            data-categoria="testes"
+            data-titulo="Testes de estabilidade"
+            data-descricao="Rodamos testes de estresse e benchmarks em todos os PCs antes da entrega.">
+      <img src="resources/img/galeria/g2.jpg" alt="Teste de estabilidade em placa de vídeo usando benchmark.">
+      <figcaption>Garantimos estabilidade e temperatura adequada antes da entrega.</figcaption>
+    </figure>
+
+    <figure class="item-galeria"
+            data-categoria="setup"
+            data-titulo="Setup finalizado"
+            data-descricao="Setup ajustado, drivers atualizados e pronto para o cliente usar.">
+      <img src="resources/img/galeria/g3.jpg" alt="Setup gamer finalizado com iluminação RGB.">
+      <figcaption>Setup final configurado e pronto para jogar.</figcaption>
+    </figure>
+
+    <figure class="item-galeria"
+            data-categoria="organizacao"
+            data-titulo="Organização de componentes"
+            data-descricao="Organização e cuidado com cada componente durante a montagem.">
+      <img src="resources/img/galeria/g4.jpg" alt="Organização de componentes e cabeamento em gabinete.">
+      <figcaption>Organização detalhada dos componentes durante a montagem.</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<!-- MODAL GALERIA -->
+<div class="modal fade" id="modal-galeria" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-tecnologia">
+
+      <div class="modal-header">
+        <h5 class="titulo-modal" id="modal-galeria-titulo">
+          <ion-icon name="images-outline" aria-hidden="true"></ion-icon>
+          Galeria Tech
+        </h5>
+        <button type="button" class="btn-fechar" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+
+      <div class="modal-body corpo-modal-galeria">
+        
+        <figure class="modal-galeria-figure">
+          <img id="modal-galeria-img" src="" alt="">
+          <figcaption id="modal-galeria-descricao" class="texto-modal"></figcaption>
+        </figure>
+        
+        <p id="modal-galeria-contagem" class="texto-aviso"></p>
+      </div>
+
+      <div class="rodape-modal">
+
+        <button type="button" class="botao-transparente" id="modal-galeria-anterior" aria-label="Imagem anterior">
+          <ion-icon name="chevron-back-outline" aria-hidden="true"></ion-icon>
+          Anterior
+        </button>
+
+        <button type="button" class="botao-neon" id="modal-galeria-proximo" aria-label="Próxima imagem">
+          Próxima
+          <ion-icon name="chevron-forward-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <button type="button" class="botao-transparente" data-bs-dismiss="modal" aria-label="Fechar galeria">
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          Fechar
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- SOBRE -->
+<section id="sobre-techstore" aria-labelledby="titulo-sobre-techstore">
+  <h2 id="titulo-sobre-techstore">Sobre a TechStore</h2>
+
+  <div class="container-sobre">
+    <div class="texto-sobre">
+      <p>
+        A TechStore Hardware nasceu da vontade de montar computadores honestos,
+        com peças de qualidade e configuração pensada para cada pessoa.
+      </p>
+      <p>
+        Hoje atendemos desde jogadores casuais até criadores de conteúdo e
+        profissionais que precisam de máquinas estáveis para trabalhar.
+      </p>
+
+      <ul class="lista-sobre">
+        <li>Montagem realizada por técnicos especializados.</li>
+        <li>Testes de estresse e temperatura em todos os PCs.</li>
+        <li>Atendimento próximo antes e após a venda.</li>
+      </ul>
+
+      <div class="linha-tempo-sobre">
+        <h3>Nossa trajetória</h3>
+        <ul>
+          <li><strong>2022</strong> — Início das atividades com foco em PCs sob medida.</li>
+          <li><strong>2023</strong> — Ampliação da equipe de suporte e montagem.</li>
+          <li><strong>2024</strong> — Lançamento da linha própria de PCs TechStore.</li>
+        </ul>
+      </div>
+
+      <div class="mvv-sobre">
+        <h3>Missão, Visão e Valores</h3>
+        <dl class="lista-mvv">
+          <dt>Missão</dt>
+          <dd>Entregar computadores prontos para uso, com foco em desempenho e transparência.</dd>
+
+          <dt>Visão</dt>
+          <dd>Ser referência em montagem de PCs personalizados na região.</dd>
+
+          <dt>Valores</dt>
+          <dd>Honestidade, cuidado com o cliente e paixão por tecnologia.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="estatisticas-sobre">
+      <div class="item-estatistica">
+        <span class="num-estatistica">+500</span>
+        <span class="rotulo-estatistica">PCs montados</span>
+      </div>
+      <div class="item-estatistica">
+        <span class="num-estatistica">+300</span>
+        <span class="rotulo-estatistica">Clientes atendidos</span>
+      </div>
+      <div class="item-estatistica">
+        <span class="num-estatistica">4,8/5</span>
+        <span class="rotulo-estatistica">Avaliação média</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- SERVIÇOS -->
+<section id="servicos-techstore" aria-labelledby="titulo-servicos-techstore">
+  <h2 id="titulo-servicos-techstore">Serviços</h2>
+
+  <div class="grade-servicos">
+    <article class="card-servico">
+      <h3>Montagem Completa</h3>
+      <p>
+        Traz as peças ou escolha com a gente: montamos, organizamos cabos,
+        testamos e devolvemos o PC pronto para uso.
+      </p>
+    </article>
+
+    <article class="card-servico">
+      <h3>Upgrade de Hardware</h3>
+      <p>
+        Avaliamos o seu PC atual e sugerimos upgrades pensando em custo-benefício,
+        reaproveitando o máximo de peças possível.
+      </p>
+    </article>
+
+    <article class="card-servico">
+      <h3>Limpeza e Manutenção</h3>
+      <p>
+        Serviço de limpeza interna, troca de pasta térmica e checagem de saúde dos componentes.
+      </p>
+    </article>
+  </div>
+
+  <!-- FAQ / PERGUNTAS FREQUENTES -->
+  <div class="faq-servicos">
+    <h3 class="titulo-faq">Perguntas Frequentes</h3>
+
+    <details>
+      <summary id="faq-tempo">Quanto tempo leva para montar um PC?</summary>
+      <p>Em média, de 3 a 5 dias úteis, dependendo da fila de montagem.</p>
+    </details>
+
+    <details>
+      <summary id="faq-pecas">Vocês trabalham com peças trazidas pelo cliente?</summary>
+      <p>Sim, desde que as peças estejam em bom estado e dentro da compatibilidade.</p>
+    </details>
+
+    <details>
+      <summary id="faq-garantia2">Como funciona a garantia?</summary>
+      <p>A garantia cobre mão de obra e defeitos de montagem. Peças têm a garantia do fabricante.</p>
+    </details>
+
+  </div>
+</section>
+
+
+
+<!-- LOCALIZAÇÃO + FORMULÁRIO DE CONTATO -->
+<section id="onde-estamos" aria-labelledby="titulo-onde-estamos">
+  <h2 id="titulo-onde-estamos">Onde Estamos e Contato</h2>
+  <p class="subtitulo-secao">
+    Veja nossa localização e envie sua dúvida ou solicitação de orçamento.
+  </p>
+
+  <div class="container-contato-local">
+
+    <!-- MAPA + INFORMAÇÕES DE CONTATO -->
+    <div class="bloco-local">
+      <iframe
+        src="https://www.google.com/maps?q=Rua%20Dr.%20Hermes%20Pacheco%201033%20Porto%20Alegre%20RS&output=embed"
+        loading="lazy"
+        allowfullscreen
+        title="Mapa indicando a localização da TechStore Hardware"
+      ></iframe>
+
+      <aside class="caixa-contato">
+        <p><strong>TechStore Hardware</strong></p>
+        <p>Rua Dr. Hermes Pacheco, 1033</p>
+        <p>Porto Alegre - RS</p>
+        <p><strong>Telefone:</strong> (51) 99670-4404</p>
+        <p><strong>Email:</strong> suporte@techstore.com</p>
+        <p><strong>Horário:</strong> Seg a Sex • 08h — 18h</p>
+      </aside>
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <form id="form-contato" class="form-contato">
+
+      <label for="campo-nome" class="sr-only">Nome completo</label>
+      <input id="campo-nome" type="text" name="nome" placeholder="Nome completo" required>
+
+      <label for="campo-email" class="sr-only">E-mail</label>
+      <input id="campo-email" type="email" name="email" placeholder="E-mail" required>
+
+      <label for="campo-telefone" class="sr-only">Telefone</label>
+      <input id="campo-telefone" type="tel" name="telefone" placeholder="Telefone / WhatsApp" required pattern="\d{10,11}">
+
+      <label for="campo-idade" class="sr-only">Idade</label>
+      <input id="campo-idade" type="number" name="idade" placeholder="Idade" min="12" max="99" required>
+
+      <label for="campo-origem" class="sr-only">Onde nos encontrou?</label>
+      <select id="campo-origem" name="origem" required>
+        <option value="" disabled selected>Onde você nos encontrou?</option>
+        <option value="google">Google</option>
+        <option value="instagram">Instagram</option>
+        <option value="indicacao">Indicação</option>
+        <option value="outros">Outros</option>
+      </select>
+
+      <label for="campo-motivo" class="sr-only">Motivo do contato</label>
+      <select id="campo-motivo" name="motivo" required>
+        <option value="" disabled selected>Motivo do contato</option>
+        <option value="orcamento">Orçamento de PC Gamer</option>
+        <option value="upgrade">Upgrade</option>
+        <option value="suporte">Suporte Técnico</option>
+        <option value="montagem">Montagem Profissional</option>
+        <option value="outros">Outros</option>
+      </select>
+
+      <label for="campo-mensagem" class="sr-only">Mensagem</label>
+      <textarea id="campo-mensagem" name="mensagem" placeholder="Descreva sua necessidade ou dúvida" required></textarea>
+
+      <label class="aceite-termos">
+        <input type="checkbox" required> Concordo com os termos de contato
+      </label>
+
+      <button type="submit" class="botao-neon">
+        <ion-icon name="send-outline" aria-hidden="true"></ion-icon>
+        Enviar mensagem
+      </button>
+    </form>
+
+  </div>
+
+</section>
+
+
+<footer id="rodape">
+  <div class="linha-rodape">
+
+    <!-- Marca / Sobre -->
+    <div class="coluna-rodape marca">
+      <h3 class="titulo-rodape">TechStore Hardware</h3>
+      <p class="sobre-rodape">
+        PCs montados com qualidade, segurança e desempenho para gamers e profissionais.
+      </p>
+    </div>
+
+    <!-- Navegação principal do footer -->
+    <nav class="coluna-rodape" aria-labelledby="titulo-menu-rodape">
+      <h3 id="titulo-menu-rodape">Menu Rápido</h3>
+      <ul>
+        <li><a href="#secao-produtos">Produtos</a></li>
+        <li><a href="#servicos-techstore">Serviços</a></li>
+        <li><a href="#onde-estamos">Localização</a></li>
+        <li><a href="#form-contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- Informações de contato -->
+    <div class="coluna-rodape">
+      <h3>Atendimento</h3>
+      <p>Seg • Sex | 08h — 18h</p>
+      <p><ion-icon name="call-outline" aria-hidden="true"></ion-icon> (51) 99670-4404</p>
+      <p><ion-icon name="mail-outline" aria-hidden="true"></ion-icon> suporte@techstore.com</p>
+    </div>
+
+    <!-- Navegação social -->
+    <nav class="coluna-rodape redes" aria-labelledby="titulo-redes-rodape">
+      <h3 id="titulo-redes-rodape">Nos siga</h3>
+      <ul class="icones-redes">
+        <li><a href="#" aria-label="WhatsApp da TechStore"><ion-icon name="logo-whatsapp" aria-hidden="true"></ion-icon></a></li>
+        <li><a href="#" aria-label="Instagram da TechStore"><ion-icon name="logo-instagram" aria-hidden="true"></ion-icon></a></li>
+        <li><a href="#" aria-label="YouTube da TechStore"><ion-icon name="logo-youtube" aria-hidden="true"></ion-icon></a></li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <hr class="linha-divisao">
+
+  <p class="copy-rodape">
+    © 2025 TechStore Hardware — Projeto acadêmico de front-end.
+  </p>
+</footer>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="resources/js/javaScript.js"></script>
+
+</body>
+</html>
+
